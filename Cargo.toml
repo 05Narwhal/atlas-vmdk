@@ -1,6 +1,6 @@
 [package]
 name = "atlas-vmdk"
-version = "26.0.2-a"
+version = "26.1.0-a"
 edition = "2024"
 rust-version = "1.88"
 license = "MIT OR Apache-2.0"
@@ -13,7 +13,7 @@ categories = ["filesystem", "parser-implementations"]
 authors = ["Julian A. Loy"]
 
 [dependencies]
-atlas-fs-core = { version = "26.0.2-a", path = "../atlas-fs-core" }
+atlas-fs-core = { version = "26.0.3-a", path = "../atlas-fs-core" }
 # Stream-optimized grains are zlib streams.
 flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"] }
 
