@@ -92,6 +92,6 @@ Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentatio
 
 | Feature | Read | Write |
 |---|---|---|
-| Browse | implemented: monolithic sparse, stream-optimized, descriptor-based | - |
-| Dynamic image | implemented | - |
+| Browse | generated images (`doc:tools/y5/diff-check.sh`): monolithic sparse and stream-optimized made by qemu-img, a FAT volume inside; descriptor-based is read, not differentially checked | - |
+| Dynamic image | generated images (`doc:tools/y5/diff-check.sh`) | - |
 <!-- /capabilities:vmdk -->
