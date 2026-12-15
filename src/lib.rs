@@ -1377,3 +1377,6 @@ pub(crate) mod tests {
         let _ = std::fs::remove_dir_all(&dir);
     }
 }
+
+mod capabilities;
+pub use capabilities::CAPABILITIES;

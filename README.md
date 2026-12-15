@@ -85,3 +85,13 @@ Licensed under either of Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-A
 | [`atlas-bitlocker`](https://github.com/05Narwhal/atlas-bitlocker) | Read BitLocker encrypted volumes: FVE metadata, password and recovery-password unlock, AES-XTS and AES-CBC sector decryption |
 
 Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentation](https://disk-atlas.julianloy.com/docs)
+## Capabilities
+
+<!-- capabilities:vmdk -->
+**VMware VMDK** (image)
+
+| Feature | Read | Write |
+|---|---|---|
+| Browse | implemented: monolithic sparse, stream-optimized, descriptor-based | - |
+| Dynamic image | implemented | - |
+<!-- /capabilities:vmdk -->
